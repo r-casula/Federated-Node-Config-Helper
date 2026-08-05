@@ -9,5 +9,5 @@ We do provide executables for both Debian and Windows systems, for now. Simply d
 
 Alternatively, you can [install Go](https://go.dev/doc/install) and run
 ```sh
-go install github.com/Aridhia-Open-Source/Federated-Node-Config-Helper
+go install github.com/r-casula/Federated-Node-Config-Helper
 ```
